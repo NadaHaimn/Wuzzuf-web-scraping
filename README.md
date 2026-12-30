@@ -1,5 +1,10 @@
 # Web Scraper for Wuzzuf Job Listings
 
+[![Live Streamlit Demo](https://img.shields.io/badge/🚀_Live_Demo-Streamlit_App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://wuzzuf-web-scraping-vankoe2pqnsywrcqh8ypt9.streamlit.app/)
+
+> **Try it live:** https://wuzzuf-web-scraping-vankoe2pqnsywrcqh8ypt9.streamlit.app/
+
+
 This Python script scrapes job listings from Wuzzuf.net for Data Analyst positions and exports the data into a CSV file. The script uses the requests library to fetch web pages, BeautifulSoup from the bs4 library for parsing HTML, and csv for writing the scraped data into a CSV file.
 
 ## Features
